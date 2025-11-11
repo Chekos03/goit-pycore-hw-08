@@ -24,7 +24,7 @@ def add_contact(args, book):
 @input_error
 def change_contact(args, book):
     if len(args) < 2:
-        return "Помилка: команда 'change' очікує 2 аргументи: change <ім'я> <новий_телефон>."
+        return "Помилка: команда 'change' очікує 2 аргументи: change <ім'я> <старий_номер>. <новий_телефон>."
     name, old_phone, new_phone = args[0], args[1], args[2]
     record = book.find(name)
     if not record:
